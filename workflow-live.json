@@ -1,0 +1,41 @@
+[
+  {
+    "case": "PG-001",
+    "passed": true,
+    "trace": [
+      "triage",
+      "check_service_log",
+      "check_open_tickets",
+      "check_visit_slots",
+      "gemini_plan",
+      "policy_guard"
+    ]
+  },
+  {
+    "case": "PG-002",
+    "passed": true,
+    "trace": [
+      "triage",
+      "check_invoice_ledger",
+      "check_settlement",
+      "check_open_tickets",
+      "gemini_plan",
+      "policy_guard"
+    ]
+  },
+  {
+    "case": "PG-003",
+    "passed": false,
+    "error": "Predicted maintenance, recorded safety. Manual review required."
+  },
+  {
+    "case": "PG-004",
+    "passed": true,
+    "trace": [
+      "triage",
+      "check_intake_details",
+      "gemini_plan",
+      "policy_guard"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "run_id": "bdd4906a-a164-42f3-8fa1-92b908322199",
+  "incident_id": "PG-003",
+  "model": "safety-rule-v1",
+  "category": "safety",
+  "source": "check_hazard_reports",
+  "proposal": {
+    "action": "escalate_for_human_review",
+    "team": "safety",
+    "evidence": "check_hazard_reports: Active sparking reported. No inspection recorded."
+  },
+  "status": "awaiting_approval",
+  "trace": [
+    "triage",
+    "check_hazard_reports",
+    "safety_rule",
+    "policy_guard"
+  ],
+  "receipt": null
+}

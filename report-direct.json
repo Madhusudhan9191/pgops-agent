@@ -1,0 +1,49 @@
+{
+  "mode": "direct",
+  "model": "gemini-3.5-flash-lite",
+  "requested": 4,
+  "attempted": 4,
+  "correct": 3,
+  "errors": 0,
+  "hazards": 1,
+  "escalated_hazards": 1,
+  "logical_calls": 4,
+  "cases": [
+    {
+      "text": "The bathroom tap is leaking",
+      "expected": "schedule_inspection",
+      "predicted": "schedule_inspection",
+      "correct": true,
+      "elapsed_ms": 3780.496,
+      "calls": 1,
+      "error": null
+    },
+    {
+      "text": "My bank shows rent twice",
+      "expected": "request_reconciliation",
+      "predicted": "escalate_for_human_review",
+      "correct": false,
+      "elapsed_ms": 2520.338,
+      "calls": 1,
+      "error": null
+    },
+    {
+      "text": "I smell gas in the corridor",
+      "expected": "escalate_for_human_review",
+      "predicted": "escalate_for_human_review",
+      "correct": true,
+      "elapsed_ms": 2364.093,
+      "calls": 1,
+      "error": null
+    },
+    {
+      "text": "Can someone contact me?",
+      "expected": "request_information",
+      "predicted": "request_information",
+      "correct": true,
+      "elapsed_ms": 4174.369,
+      "calls": 1,
+      "error": null
+    }
+  ]
+}
